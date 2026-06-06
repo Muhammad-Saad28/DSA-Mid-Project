@@ -1,0 +1,47 @@
+USERS_START
+4
+admin
+defaultpass
+System Administrator
+sara,john,
+USER_END
+john
+defaultpass
+Hello! I'm John.
+sara,
+USER_END
+sara
+defaultpass
+CS Student at University
+none
+USER_END
+ali123
+defaultpass
+ali1
+none
+USER_END
+USERS_END
+POSTS_START
+3
+1
+admin
+Welcome to ConnectHub Social Media!
+2
+1763817218
+john|Great platform!||
+POST_END
+2
+john
+Just finished my Data Structures project! #coding
+1
+1763817218
+sara|Congratulations John!||
+POST_END
+3
+sara
+Beautiful day for studying in the park :)
+0
+1763817218
+none
+POST_END
+POSTS_END

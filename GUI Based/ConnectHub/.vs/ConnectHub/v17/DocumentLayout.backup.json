@@ -1,0 +1,221 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|e:\\university\\projects\\sem3\\dsa mid project\\lab project\\mid\\gui based\\connecthub\\connecthub\\datastructures\\customqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|solutionrelative:connecthub\\datastructures\\customqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|e:\\university\\projects\\sem3\\dsa mid project\\lab project\\mid\\gui based\\connecthub\\connecthub\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|solutionrelative:connecthub\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|e:\\university\\projects\\sem3\\dsa mid project\\lab project\\mid\\gui based\\connecthub\\connecthub\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|solutionrelative:connecthub\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|e:\\university\\projects\\sem3\\dsa mid project\\lab project\\mid\\gui based\\connecthub\\connecthub\\datastructures\\friendlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|solutionrelative:connecthub\\datastructures\\friendlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|e:\\university\\projects\\sem3\\dsa mid project\\lab project\\mid\\gui based\\connecthub\\connecthub\\datastructures\\sortingalgorithms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|solutionrelative:connecthub\\datastructures\\sortingalgorithms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|e:\\university\\projects\\sem3\\dsa mid project\\lab project\\mid\\gui based\\connecthub\\connecthub\\datastructures\\customstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|solutionrelative:connecthub\\datastructures\\customstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|e:\\university\\projects\\sem3\\dsa mid project\\lab project\\mid\\gui based\\connecthub\\connecthub\\services\\validationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|solutionrelative:connecthub\\services\\validationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|e:\\university\\projects\\sem3\\dsa mid project\\lab project\\mid\\gui based\\connecthub\\connecthub\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|solutionrelative:connecthub\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|e:\\university\\projects\\sem3\\dsa mid project\\lab project\\mid\\gui based\\connecthub\\connecthub\\services\\postservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|solutionrelative:connecthub\\services\\postservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|e:\\university\\projects\\sem3\\dsa mid project\\lab project\\mid\\gui based\\connecthub\\connecthub\\services\\filedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|solutionrelative:connecthub\\services\\filedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|e:\\university\\projects\\sem3\\dsa mid project\\lab project\\mid\\gui based\\connecthub\\connecthub\\services\\feedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D49A038-ECEF-4BDE-B947-DD912F22350E}|ConnectHub\\ConnectHub.csproj|solutionrelative:connecthub\\services\\feedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomQueue.cs",
+              "DocumentMoniker": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\DataStructures\\CustomQueue.cs",
+              "RelativeDocumentMoniker": "ConnectHub\\DataStructures\\CustomQueue.cs",
+              "ToolTip": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\DataStructures\\CustomQueue.cs",
+              "RelativeToolTip": "ConnectHub\\DataStructures\\CustomQueue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:07:36.382Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomStack.cs",
+              "DocumentMoniker": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\DataStructures\\CustomStack.cs",
+              "RelativeDocumentMoniker": "ConnectHub\\DataStructures\\CustomStack.cs",
+              "ToolTip": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\DataStructures\\CustomStack.cs",
+              "RelativeToolTip": "ConnectHub\\DataStructures\\CustomStack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:07:37.706Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SortingAlgorithms.cs",
+              "DocumentMoniker": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\DataStructures\\SortingAlgorithms.cs",
+              "RelativeDocumentMoniker": "ConnectHub\\DataStructures\\SortingAlgorithms.cs",
+              "ToolTip": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\DataStructures\\SortingAlgorithms.cs",
+              "RelativeToolTip": "ConnectHub\\DataStructures\\SortingAlgorithms.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:07:40.153Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FriendList.cs",
+              "DocumentMoniker": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\DataStructures\\FriendList.cs",
+              "RelativeDocumentMoniker": "ConnectHub\\DataStructures\\FriendList.cs",
+              "ToolTip": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\DataStructures\\FriendList.cs",
+              "RelativeToolTip": "ConnectHub\\DataStructures\\FriendList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:07:38.893Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ConnectHub\\Models\\User.cs",
+              "ToolTip": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\Models\\User.cs",
+              "RelativeToolTip": "ConnectHub\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:07:43.227Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Post.cs",
+              "DocumentMoniker": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\Models\\Post.cs",
+              "RelativeDocumentMoniker": "ConnectHub\\Models\\Post.cs",
+              "ToolTip": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\Models\\Post.cs",
+              "RelativeToolTip": "ConnectHub\\Models\\Post.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:07:41.603Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ValidationHelper.cs",
+              "DocumentMoniker": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\Services\\ValidationHelper.cs",
+              "RelativeDocumentMoniker": "ConnectHub\\Services\\ValidationHelper.cs",
+              "ToolTip": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\Services\\ValidationHelper.cs",
+              "RelativeToolTip": "ConnectHub\\Services\\ValidationHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:07:54.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "ConnectHub\\Services\\UserService.cs",
+              "ToolTip": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\Services\\UserService.cs",
+              "RelativeToolTip": "ConnectHub\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:07:52.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PostService.cs",
+              "DocumentMoniker": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\Services\\PostService.cs",
+              "RelativeDocumentMoniker": "ConnectHub\\Services\\PostService.cs",
+              "ToolTip": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\Services\\PostService.cs",
+              "RelativeToolTip": "ConnectHub\\Services\\PostService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:07:49.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FileDatabase.cs",
+              "DocumentMoniker": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\Services\\FileDatabase.cs",
+              "RelativeDocumentMoniker": "ConnectHub\\Services\\FileDatabase.cs",
+              "ToolTip": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\Services\\FileDatabase.cs",
+              "RelativeToolTip": "ConnectHub\\Services\\FileDatabase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:07:48.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FeedService.cs",
+              "DocumentMoniker": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\Services\\FeedService.cs",
+              "RelativeDocumentMoniker": "ConnectHub\\Services\\FeedService.cs",
+              "ToolTip": "E:\\University\\Projects\\Sem3\\DSA Mid Project\\Lab Project\\Mid\\GUI Based\\ConnectHub\\ConnectHub\\Services\\FeedService.cs",
+              "RelativeToolTip": "ConnectHub\\Services\\FeedService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:07:46.507Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

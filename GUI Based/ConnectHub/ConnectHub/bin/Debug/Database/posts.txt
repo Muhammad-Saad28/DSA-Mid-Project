@@ -1,0 +1,9 @@
+post2|moiz|Captured amazing sunset at Sea View today! Karachi never fails to impress. 🌅 #photography|2024-11-15 09:20:00|18|False
+post3|ali|New personal record at the gym today! 100kg bench press! 💪 #fitness #workout|2024-11-15 08:15:00|32|False
+post4|zain|Streaming Valorant tonight! Come join the ranked grind! 🎮 #gaming #streaming|2024-11-14 20:30:00|45|False
+post6|moiz|Photography tip: Golden hour in Karachi is absolutely magical for portraits! 📸|2024-11-14 14:20:00|22|False
+post7|ali|Meal prep Sunday done! Chicken, rice, and veggies for the week. 🥗 #nutrition|2024-11-14 11:30:00|15|False
+post8|zain|Just hit Diamond rank in Valorant! The grind continues! 🏆 #gaming|2024-11-14 10:00:00|38|False
+post9|john_doe|Visiting Pakistan next month! Any recommendations for places to see in Karachi? #travel|2024-11-13 16:45:00|8|False
+post10|jane_smith|Working on a new UI design project. Dark themes are so popular these days! #design|2024-11-13 14:30:00|11|False
+3df0291c-1d7f-4213-a92e-74a12ea8d019|saad|Hello|2025-12-04 10:35:19|0|False
